@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 830" width="1400" height="830" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1400" height="830" fill="#fff"/><rect x="30" y="30" width="1340" height="670" rx="18" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="430" y1="110" x2="180" y2="370" stroke="#475569" stroke-width="2.5"/>
+<rect x="250.68" y="228.0" width="108.64000000000001" height="22" rx="5" fill="#f1f5f9"/>
+<text x="305.0" y="244.0" font-size="13" fill="#475569" font-weight="600" text-anchor="middle">172.16.0.0/30</text>
+<line x1="430" y1="110" x2="680" y2="370" stroke="#475569" stroke-width="2.5"/>
+<rect x="500.68" y="228.0" width="108.64000000000001" height="22" rx="5" fill="#f1f5f9"/>
+<text x="555.0" y="244.0" font-size="13" fill="#475569" font-weight="600" text-anchor="middle">172.16.0.4/30</text>
+<path d="M270 370 L590 370" fill="none" stroke="#c2410c" stroke-width="3.5" stroke-dasharray="9 6"/>
+<rect x="390.0" y="358" width="80" height="22" rx="5" fill="#f1f5f9"/>
+<text x="430" y="374" font-size="14" fill="#c2410c" font-weight="600" text-anchor="middle">VXLAN</text>
+<line x1="180" y1="411" x2="180" y2="580" stroke="#475569" stroke-width="2.5"/>
+<rect x="162.92" y="500.4" width="34.160000000000004" height="22" rx="5" fill="#f1f5f9"/>
+<text x="180.0" y="516.4" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">Et5</text>
+<line x1="630" y1="411" x2="490" y2="580" stroke="#475569" stroke-width="2.5"/>
+<rect x="528.92" y="500.4" width="34.160000000000004" height="22" rx="5" fill="#f1f5f9"/>
+<text x="546.0" y="516.4" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">Et5</text>
+<line x1="680" y1="411" x2="680" y2="580" stroke="#475569" stroke-width="2.5"/>
+<rect x="662.92" y="500.4" width="34.160000000000004" height="22" rx="5" fill="#f1f5f9"/>
+<text x="680.0" y="516.4" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">Et3</text>
+<line x1="730" y1="411" x2="870" y2="580" stroke="#475569" stroke-width="2.5"/>
+<rect x="796.92" y="500.4" width="34.160000000000004" height="22" rx="5" fill="#f1f5f9"/>
+<text x="814.0" y="516.4" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">Et4</text>
+<rect x="105" y="580" width="150" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="180" y="605" font-size="16" fill="#1d4ed8" font-weight="700" text-anchor="middle">HOST1</text>
+<text x="180" y="627" font-size="14" fill="#1d4ed8" font-weight="600" text-anchor="middle">VLAN 10</text>
+<text x="180" y="649" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">192.168.10.10</text>
+<rect x="415" y="580" width="150" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="490" y="605" font-size="16" fill="#1d4ed8" font-weight="700" text-anchor="middle">HOST2</text>
+<text x="490" y="627" font-size="14" fill="#1d4ed8" font-weight="600" text-anchor="middle">VLAN 10</text>
+<text x="490" y="649" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">192.168.10.20</text>
+<rect x="605" y="580" width="150" height="84" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="680" y="605" font-size="16" fill="#1d4ed8" font-weight="700" text-anchor="middle">HOST4</text>
+<text x="680" y="627" font-size="14" fill="#1d4ed8" font-weight="600" text-anchor="middle">VLAN 40</text>
+<text x="680" y="649" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">192.168.40.40</text>
+<rect x="795" y="580" width="150" height="84" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+<text x="870" y="605" font-size="16" fill="#7e22ce" font-weight="700" text-anchor="middle">HOST3</text>
+<text x="870" y="627" font-size="14" fill="#7e22ce" font-weight="600" text-anchor="middle">VLAN 20</text>
+<text x="870" y="649" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle">192.168.20.30</text>
+<rect x="985" y="70" width="355" height="594" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1162" y="108" font-size="17" fill="#1f2937" font-weight="700" text-anchor="middle">Route leaking between the VRFs</text>
+<rect x="1010" y="135" width="305" height="138" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="1162" y="163" font-size="16" fill="#1d4ed8" font-weight="700" text-anchor="middle">VRF-VLAN-SERVERS</text>
+<text x="1162" y="187" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">L3VNI 50001</text>
+<text x="1162" y="211" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">VLAN 10 and VLAN 40</text>
+<text x="1162" y="231" font-size="13" fill="#475569" font-weight="400" text-anchor="middle">192.168.10.0/24, 192.168.40.0/24</text>
+<text x="1162" y="257" font-size="14" fill="#1d4ed8" font-weight="700" text-anchor="middle">Exports RT 50001:50001</text>
+<rect x="1010" y="501" width="305" height="138" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+<text x="1162" y="529" font-size="16" fill="#7e22ce" font-weight="700" text-anchor="middle">VRF-VLAN-SECU</text>
+<text x="1162" y="553" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">L3VNI 50002</text>
+<text x="1162" y="577" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">VLAN 20</text>
+<text x="1162" y="597" font-size="13" fill="#475569" font-weight="400" text-anchor="middle">192.168.20.0/24</text>
+<text x="1162" y="623" font-size="14" fill="#7e22ce" font-weight="700" text-anchor="middle">Exports RT 50002:50002</text>
+<line x1="1085" y1="277" x2="1085" y2="485" stroke="#1d4ed8" stroke-width="4"/>
+<path d="M1076 483 L1094 483 L1085 497 Z" fill="#1d4ed8"/>
+<line x1="1240" y1="497" x2="1240" y2="289" stroke="#7e22ce" stroke-width="4"/>
+<path d="M1231 291 L1249 291 L1240 277 Z" fill="#7e22ce"/>
+<rect x="1030.0" y="362" width="110" height="22" rx="5" fill="#fff"/>
+<text x="1085" y="378" font-size="13" fill="#1d4ed8" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1030.0" y="384" width="110" height="22" rx="5" fill="#fff"/>
+<text x="1085" y="400" font-size="13" fill="#1d4ed8" font-weight="600" text-anchor="middle">50001:50001</text>
+<rect x="1185.0" y="362" width="110" height="22" rx="5" fill="#fff"/>
+<text x="1240" y="378" font-size="13" fill="#7e22ce" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1185.0" y="384" width="110" height="22" rx="5" fill="#fff"/>
+<text x="1240" y="400" font-size="13" fill="#7e22ce" font-weight="600" text-anchor="middle">50002:50002</text>
+<rect x="340" y="69" width="180" height="82" rx="10" fill="#334155"/>
+<text x="430" y="97" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">SPINE1</text>
+<text x="430" y="118" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">AS 65001</text>
+<text x="430" y="137" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">10.0.0.1</text>
+<rect x="90" y="329" width="180" height="82" rx="10" fill="#1d4ed8"/>
+<text x="180" y="357" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">LEAF1</text>
+<text x="180" y="378" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">AS 65011</text>
+<text x="180" y="397" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">10.0.0.10</text>
+<rect x="590" y="329" width="180" height="82" rx="10" fill="#1d4ed8"/>
+<text x="680" y="357" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">LEAF2</text>
+<text x="680" y="378" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">AS 65012</text>
+<text x="680" y="397" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">10.0.0.20</text>
+<line x1="60" y1="738" x2="105" y2="738" stroke="#475569" stroke-width="3"/>
+<text x="115" y="743" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">Routed link, eBGP underlay</text>
+<line x1="350" y1="738" x2="395" y2="738" fill="none" stroke="#c2410c" stroke-width="3.5" stroke-dasharray="9 6"/>
+<text x="405" y="743" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">VXLAN tunnel</text>
+<text x="560" y="743" font-size="14" fill="#475569" font-weight="400" text-anchor="start">The address in each switch is Loopback0, used as VTEP on the leaves</text>
+<text x="700" y="794" font-size="17" fill="#1f2937" font-weight="600" text-anchor="middle">Each VRF imports the route target of the other, so the two VRFs reach each other without a firewall.</text>
+</svg>
